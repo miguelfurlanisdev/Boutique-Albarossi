@@ -27,7 +27,7 @@
       <svg><use href="#cacto"/></svg><span>Boutique <em>Albarossi</em></span>
     </a>
     <nav id="nav" aria-label="Principal">
-      <a href="#inicio">Início</a><a href="#colecoes">Coleções</a>
+      <a href="#inicio">Início</a><a href="#selecao">Seleção</a>
       <a href="#sobre">Sobre a Boutique</a><a href="#contato">Contato</a>
       <a class="btn btn-sm nav-cta" data-wa target="_blank" rel="noopener">Atendimento no WhatsApp</a>
     </nav>
@@ -35,22 +35,16 @@
   </header>
 
   <main id="conteudo">
-    <!-- HERO -->
+    <!-- HERO: sem foto, só tipografia e a marca; o foco é o WhatsApp -->
     <section id="inicio" class="hero">
-      <div class="hero-txt">
-        <p class="eyebrow">Sorocaba · Moda feminina</p>
-        <h1>Seu estilo,<br><em>sua essência.</em></h1>
-        <p class="lead">Elegância, conforto e peças escolhidas para valorizar o seu estilo em cada ocasião.</p>
-        <div class="acoes"><a class="btn" href="#vitrine">Conheça nossas peças</a><a class="btn btn-ghost" href="#contato">Fale conosco</a></div>
-      </div>
-      <div class="hero-img">
-        <img class="arco" src="assets/img/conjunto-turquesa.jpg" alt="Modelo com blazer turquesa e calça pink" width="408" height="344" fetchpriority="high" style="object-position:55% 50%">
-        <img class="redondo" src="assets/img/blazer-rosa.jpg" alt="Modelo com blazer rosa" width="470" height="350" style="object-position:62% 30%">
-        <svg class="deco" aria-hidden="true"><use href="#cacto"/></svg>
-      </div>
+      <svg class="deco" aria-hidden="true"><use href="#cacto"/></svg>
+      <p class="eyebrow">Sorocaba · Moda feminina</p>
+      <h1>Seu estilo,<br><em>sua essência.</em></h1>
+      <p class="lead">Elegância, conforto e peças escolhidas para valorizar o seu estilo em cada ocasião.</p>
+      <div class="acoes"><a class="btn btn-rosa" data-wa target="_blank" rel="noopener">Conversar pelo WhatsApp</a><a class="btn btn-ghost" href="#selecao">Ver peças selecionadas</a></div>
     </section>
 
-    <!-- SOBRE -->
+    <!-- SOBRE: foto da proprietária -->
     <section id="sobre" class="sec sobre">
       <img class="reveal" src="assets/img/fatima.jpg" alt="Fátima Albarossi, proprietária da boutique" width="238" height="238" loading="lazy">
       <div class="reveal">
@@ -60,27 +54,11 @@
       </div>
     </section>
 
-    <!-- COLEÇÕES -->
-    <section id="colecoes" class="sec">
-      <div class="titulo reveal"><p class="eyebrow">Coleções</p><h2>Explore por categoria</h2></div>
-      <div id="cats" class="cats"></div>
-    </section>
-
-    <!-- VITRINE -->
-    <section id="vitrine" class="sec claro">
-      <div class="titulo reveal"><p class="eyebrow">Peças em destaque</p><h2>Escolha a sua</h2>
-        <p class="nota">Fotos ilustrativas. Disponibilidade, tamanhos e preços mudam rápido: consulte pelo WhatsApp.</p></div>
-      <div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoria"></div>
-      <div id="grade" class="grade"></div>
-    </section>
-
-    <!-- EDITORIAL -->
-    <section class="sec">
-      <div class="edit">
-        <figure class="reveal e1"><img src="assets/img/casaco-rosa.jpg" alt="Look rosa com casaco longo" loading="lazy" width="416" height="428"><figcaption>Encontre combinações que têm a sua personalidade.</figcaption></figure>
-        <figure class="reveal e2"><img src="assets/img/blazer-rosa.jpg" alt="Modelo de blazer rosa" loading="lazy" width="470" height="350"><figcaption>Detalhes que transformam o look.</figcaption></figure>
-        <figure class="reveal e3"><img src="assets/img/chapeu-pelo.jpg" alt="Modelo com chapéu de pelo marrom" loading="lazy" width="462" height="466"><figcaption>Seu estilo em cada ocasião.</figcaption></figure>
-      </div>
+    <!-- SELEÇÃO: poucas peças escolhidas pela dona, só para dar noção da qualidade -->
+    <section id="selecao" class="sec claro">
+      <div class="titulo reveal"><p class="eyebrow">Seleção da Fátima</p><h2>Uma amostra do nosso estilo</h2>
+        <p class="nota">Algumas peças escolhidas pela proprietária. O estoque muda rápido: consulte disponibilidade, tamanhos e preços pelo WhatsApp.</p></div>
+      <div id="selecao-lista" class="grade"></div>
     </section>
 
     <!-- CHAMADA WHATSAPP -->
@@ -90,20 +68,22 @@
       <a class="btn btn-rosa" data-wa target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
     </section>
 
-    <!-- LOCALIZAÇÃO -->
-    <section id="contato" class="sec local reveal">
-      <div><p class="eyebrow">Localização</p><h2>Venha nos visitar</h2>
-        <address id="endereco"></address>
-        <p id="horario" class="nota"></p>
-        <p class="nota">Endereço sujeito a confirmação.</p>
-        <a id="mapa" class="btn" target="_blank" rel="noopener">Como chegar</a></div>
-      <div class="selo-loc" aria-hidden="true"><svg><use href="#cacto"/></svg></div>
+    <!-- CONTATO: WhatsApp, Instagram e endereço -->
+    <section id="contato" class="sec reveal">
+      <div class="titulo"><p class="eyebrow">Contato</p><h2>Fale com a gente ou venha nos visitar</h2></div>
+      <div class="vias">
+        <a class="via" data-wa target="_blank" rel="noopener"><small>WhatsApp</small><strong>Conversar agora</strong><span>Disponibilidade, tamanhos e preços</span></a>
+        <a class="via" data-ig target="_blank" rel="noopener"><small>Instagram</small><strong id="ig-user"></strong><span>Veja as novidades da loja</span></a>
+        <div class="via"><small>Endereço</small><strong id="endereco"></strong><span id="horario"></span>
+          <a id="mapa" class="btn btn-sm" target="_blank" rel="noopener">Como chegar</a></div>
+      </div>
+      <p class="nota">Endereço sujeito a confirmação.</p>
     </section>
   </main>
 
   <footer>
     <div class="brand"><svg><use href="#cacto"/></svg><span>Boutique <em>Albarossi</em></span></div>
-    <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#colecoes">Coleções</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#selecao">Seleção</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
       <a data-ig target="_blank" rel="noopener">Instagram</a><a data-wa target="_blank" rel="noopener">WhatsApp</a></nav>
     <p>© <span id="ano"></span> Boutique Albarossi. Todos os direitos reservados.</p>
   </footer>
