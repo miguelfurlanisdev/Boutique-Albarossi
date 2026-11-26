@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique Albarossi | Moda feminina em Sorocaba</title>
+  <meta name="description" content="Boutique Albarossi, em Sorocaba: elegância, conforto, roupas e acessórios femininos. Conheça as peças e consulte pelo WhatsApp.">
+  <meta property="og:title" content="Boutique Albarossi">
+  <meta property="og:description" content="Seu estilo, sua essência. Roupas e acessórios com elegância e conforto.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/conjunto-rosa.jpg">
+  <meta name="theme-color" content="#F7F3EA">
+  <!-- Favicon provisório: cacto em SVG -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='12' fill='%23F7F3EA'/%3E%3Cpath d='M10 20V8a2 2 0 0 1 4 0v12M10 15H8a1 1 0 0 1-1-1v-3m7 4h2a1 1 0 0 0 1-1v-3' stroke='%23354936' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ícone do cacto (provisório, desenhado em SVG; trocar pela logo original) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cacto" viewBox="0 0 24 24"><path d="M10 22V7a2.5 2.5 0 0 1 5 0v15M10 15H7.5A1.5 1.5 0 0 1 6 13.5V10m9 6h2.5a1.5 1.5 0 0 0 1.5-1.5V11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header>
+    <a class="brand" href="#inicio" aria-label="Boutique Albarossi, início">
+      <svg><use href="#cacto"/></svg><span>Boutique <em>Albarossi</em></span>
+    </a>
+    <nav id="nav" aria-label="Principal">
+      <a href="#inicio">Início</a><a href="#colecoes">Coleções</a>
+      <a href="#sobre">Sobre a Boutique</a><a href="#contato">Contato</a>
+      <a class="btn btn-sm nav-cta" data-wa target="_blank" rel="noopener">Atendimento no WhatsApp</a>
+    </nav>
+    <button id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-txt">
+        <p class="eyebrow">Sorocaba · Moda feminina</p>
+        <h1>Seu estilo,<br><em>sua essência.</em></h1>
+        <p class="lead">Elegância, conforto e peças escolhidas para valorizar o seu estilo em cada ocasião.</p>
+        <div class="acoes"><a class="btn" href="#vitrine">Conheça nossas peças</a><a class="btn btn-ghost" href="#contato">Fale conosco</a></div>
+      </div>
+      <div class="hero-img">
+        <img class="arco" src="assets/img/conjunto-turquesa.jpg" alt="Modelo com blazer turquesa e calça pink" width="408" height="344" fetchpriority="high" style="object-position:55% 50%">
+        <img class="redondo" src="assets/img/blazer-rosa.jpg" alt="Modelo com blazer rosa" width="470" height="350" style="object-position:62% 30%">
+        <svg class="deco" aria-hidden="true"><use href="#cacto"/></svg>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sec sobre">
+      <img class="reveal" src="assets/img/fatima.jpg" alt="Fátima Albarossi, proprietária da boutique" width="238" height="238" loading="lazy">
+      <div class="reveal">
+        <p class="eyebrow">Sobre a Boutique</p>
+        <h2>Vestir-se bem também é <em>expressar quem você é.</em></h2>
+        <p>Na Boutique Albarossi, acreditamos que se vestir bem também é uma forma de expressar sua personalidade. Reunimos roupas e acessórios para quem busca elegância, conforto e combinações que valorizam seu próprio estilo.</p>
+      </div>
+    </section>
+
+    <!-- COLEÇÕES -->
+    <section id="colecoes" class="sec">
+      <div class="titulo reveal"><p class="eyebrow">Coleções</p><h2>Explore por categoria</h2></div>
+      <div id="cats" class="cats"></div>
+    </section>
+
+    <!-- VITRINE -->
+    <section id="vitrine" class="sec claro">
+      <div class="titulo reveal"><p class="eyebrow">Peças em destaque</p><h2>Escolha a sua</h2>
+        <p class="nota">Fotos ilustrativas. Disponibilidade, tamanhos e preços mudam rápido: consulte pelo WhatsApp.</p></div>
+      <div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoria"></div>
+      <div id="grade" class="grade"></div>
+    </section>
+
+    <!-- EDITORIAL -->
+    <section class="sec">
+      <div class="edit">
+        <figure class="reveal e1"><img src="assets/img/casaco-rosa.jpg" alt="Look rosa com casaco longo" loading="lazy" width="416" height="428"><figcaption>Encontre combinações que têm a sua personalidade.</figcaption></figure>
+        <figure class="reveal e2"><img src="assets/img/blazer-rosa.jpg" alt="Modelo de blazer rosa" loading="lazy" width="470" height="350"><figcaption>Detalhes que transformam o look.</figcaption></figure>
+        <figure class="reveal e3"><img src="assets/img/chapeu-pelo.jpg" alt="Modelo com chapéu de pelo marrom" loading="lazy" width="462" height="466"><figcaption>Seu estilo em cada ocasião.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- CHAMADA WHATSAPP -->
+    <section class="cta reveal">
+      <h2>Encontrou uma peça que combina com você?</h2>
+      <p>Entre em contato com a Boutique Albarossi para consultar disponibilidade, tamanhos e outras informações.</p>
+      <a class="btn btn-rosa" data-wa target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="contato" class="sec local reveal">
+      <div><p class="eyebrow">Localização</p><h2>Venha nos visitar</h2>
+        <address id="endereco"></address>
+        <p id="horario" class="nota"></p>
+        <p class="nota">Endereço sujeito a confirmação.</p>
+        <a id="mapa" class="btn" target="_blank" rel="noopener">Como chegar</a></div>
+      <div class="selo-loc" aria-hidden="true"><svg><use href="#cacto"/></svg></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><svg><use href="#cacto"/></svg><span>Boutique <em>Albarossi</em></span></div>
+    <nav aria-label="Rodapé"><a href="#inicio">Início</a><a href="#colecoes">Coleções</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+      <a data-ig target="_blank" rel="noopener">Instagram</a><a data-wa target="_blank" rel="noopener">WhatsApp</a></nav>
+    <p>© <span id="ano"></span> Boutique Albarossi. Todos os direitos reservados.</p>
+  </footer>
+
+  <a class="flutuante" data-wa target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.200-.7-2.700-1.100-4.400-3.900-4.500-4-.1-.2-1.100-1.400-1.100-2.700s.7-1.900.9-2.200c.2-.2.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.300 0 .5l-.4.600c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.800.9c.3.100.5.200.5.300.1.200.1.800-.1 1.300Z"/></svg>
+  </a>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
